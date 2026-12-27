@@ -1,424 +1,366 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="shortcut icon" type="image/png" href="./images/favicon.png" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dawit Gebrehiwot | Full-Stack Developer: Angular, React, Java Spring Boot, Node.js</title>
+  <meta name="description" content="Dawit Gebrehiwot is a full-stack developer working with Angular, React, Next.js, Java Spring Boot, NestJS and PostgreSQL. Open to remote work and to relocation with visa sponsorship.">
+  <meta name="author" content="Dawit Gebrehiwot">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f3f7f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1613" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://dave0ab.github.io/Dawit-portfolio/">
 
-  <title>
-    Dawit Gebrehiwot | Full Stack Developer — Angular, Spring Boot &amp; Node.js
-  </title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dawit Gebrehiwot">
+  <meta property="og:title" content="Dawit Gebrehiwot, full-stack developer">
+  <meta property="og:description" content="Angular, React and Next.js on the front. Java Spring Boot and NestJS on the back. Open to remote work and to relocation with visa sponsorship.">
+  <meta property="og:url" content="https://dave0ab.github.io/Dawit-portfolio/">
+  <meta property="og:image" content="https://dave0ab.github.io/Dawit-portfolio/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dawit Gebrehiwot, full-stack developer, with his photo">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <meta name="description" content="Full Stack Developer based in Addis Ababa, Ethiopia. I build scalable SaaS platforms, secure APIs, and production-ready systems using Angular, Spring Boot, Java, NestJS, and AWS.">
-  <meta name="keywords" content="Dawit Gebrehiwot, Full Stack Developer, Angular, Spring Boot, Java, NestJS, TypeScript, PostgreSQL, AWS, REST API, SaaS, Healthcare, CRM, Fintech, Addis Ababa" />
-  <link rel="stylesheet" href="index.css" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="180x180">
+  <link rel="apple-touch-icon" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    /* Apply a saved theme before the first paint. Without one, the system setting is used. */
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/script.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dawit Gebrehiwot",
+    "jobTitle": "Full-Stack Developer",
+    "url": "https://dave0ab.github.io/Dawit-portfolio/",
+    "image": "https://dave0ab.github.io/Dawit-portfolio/assets/img/dawit-gebrehiwot.webp",
+    "email": "mailto:dave0ab@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Addis Ababa", "addressCountry": "ET" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Woldia University" },
+    "knowsLanguage": ["en", "am"],
+    "knowsAbout": ["Angular", "React", "Next.js", "TypeScript", "Java", "Spring Boot", "Node.js", "NestJS", "PostgreSQL"],
+    "sameAs": ["https://www.linkedin.com/in/dawit-gebrehiwot/", "https://github.com/dave0ab"]
+  }
+  </script>
 </head>
 
-<body>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- ***** Header ***** -->
-
-  <header class="header" role="banner" id="top">
-    <div class="row">
-      <nav class="nav" role="navigation">
-        <ul class="nav__items">
-          <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
-          <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
-          <li class="nav__item"><a href="#experience" class="nav__link">Experience</a></li>
-          <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
-          <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
-        </ul>
-      </nav>
-      <div style="text-align: left" id="google_translate_element"></div>
-    </div>
-    <br><br><br><br>
-    <div class="header__text-box row">
-      <div class="header__text">
-        <h1 class="heading-primary">
-          <span>Dawit Gebrehiwot</span>
-        </h1>
-        <p>Full Stack Developer — Angular, Spring Boot &amp; Node.js.<br>
-          I build scalable SaaS platforms, secure APIs, and production-ready systems.</p>
-        <a href="#contact" class="btn btn--pink">Get in touch</a>
-      </div>
-    </div>
+  <header class="bar wrap">
+    <a class="bar__name" href="#top">Dawit Gebrehiwot</a>
+    <nav class="bar__nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" type="button" hidden>
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      <span class="theme__label">Dark mode</span>
+    </button>
   </header>
 
-  <main role="main">
+  <main id="main" tabindex="-1">
 
-    <!-- ***** Work ***** -->
-
-    <section class="work" id="work">
-      <div class="row">
-        <h2>My Work</h2>
-        <div class="work__boxes">
-
-          <div class="work__box">
-            <div class="work__text">
-              <h3>TalentGate</h3>
-              <p style="text-align: justify;">
-                My own startup: an AI recruiting platform for Ethiopia with a web app, admin app, API, AI service and Telegram bot. It screens CVs and transcribes video interviews in Amharic and English.
-              </p>
-              <ul class="work__list">
-                <li>NestJS</li>
-                <li>Next.js</li>
-                <li>PostgreSQL</li>
-                <li>OpenAI API</li>
-              </ul>
-            </div>
-            <div class="work__image-box work__placeholder">
-              <div class="work__placeholder-inner">
-                <span class="work__placeholder-label">Recruiting</span>
-                <div class="work__placeholder-stack">
-                  <span>NestJS</span>
-                  <span>Next.js</span>
-                  <span>PostgreSQL</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="work__box">
-            <div class="work__text">
-              <h3>GonnaOrder</h3>
-              <p style="text-align: justify;">
-                Online ordering and reservations for restaurants. I build backend and frontend features in a large shared codebase, including reservation cancellation by email link, shareable category links and floor-plan rules.
-              </p>
-              <ul class="work__list">
-                <li>Java 21</li>
-                <li>Spring Boot</li>
-                <li>Angular</li>
-                <li>TypeScript</li>
-              </ul>
-            </div>
-            <div class="work__image-box work__placeholder">
-              <div class="work__placeholder-inner">
-                <span class="work__placeholder-label">Ordering</span>
-                <div class="work__placeholder-stack">
-                  <span>Java 21</span>
-                  <span>Spring Boot</span>
-                  <span>Angular</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="work__box">
-            <div class="work__text">
-              <h3>Autoversal</h3>
-              <p style="text-align: justify;">
-                A vehicle data platform. I built REST APIs for vehicle master data, VIN records and depreciation schedules, added Redis caching, and connected the admin and client screens.
-              </p>
-              <ul class="work__list">
-                <li>Java 21</li>
-                <li>Spring Boot</li>
-                <li>Next.js</li>
-                <li>Redis</li>
-              </ul>
-            </div>
-            <div class="work__image-box work__placeholder">
-              <div class="work__placeholder-inner">
-                <span class="work__placeholder-label">Vehicle data</span>
-                <div class="work__placeholder-stack">
-                  <span>Java 21</span>
-                  <span>Spring Boot</span>
-                  <span>Next.js</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="work__box">
-            <div class="work__text">
-              <h3>Medical License Factory CRM</h3>
-              <p style="text-align: justify;">
-                A CRM for medical licensing covering contacts, sales pipeline, cases, documents and reports. It reads licence dates from uploaded documents with AI, sends expiry reminders, and brings email and WhatsApp messages into each client's record.
-              </p>
-              <ul class="work__list">
-                <li>Angular</li>
-                <li>Node.js</li>
-                <li>PostgreSQL</li>
-                <li>WhatsApp API</li>
-              </ul>
-            </div>
-            <div class="work__image-box work__placeholder">
-              <div class="work__placeholder-inner">
-                <span class="work__placeholder-label">CRM</span>
-                <div class="work__placeholder-stack">
-                  <span>Angular</span>
-                  <span>Node.js</span>
-                  <span>PostgreSQL</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="work__box">
-            <div class="work__text">
-              <h3>LabEndoc Healthcare Platform</h3>
-              <p style="text-align: justify;">
-                A multi-clinic healthcare platform that keeps each clinic's data in its own database behind a single sign-on, with two-factor codes, role-based access, audit logs and AI transcription of clinical notes.
-              </p>
-              <ul class="work__list">
-                <li>Angular</li>
-                <li>Node.js</li>
-                <li>PostgreSQL</li>
-                <li>Docker</li>
-              </ul>
-            </div>
-            <div class="work__image-box work__placeholder">
-              <div class="work__placeholder-inner">
-                <span class="work__placeholder-label">Healthcare</span>
-                <div class="work__placeholder-stack">
-                  <span>Angular</span>
-                  <span>Node.js</span>
-                  <span>PostgreSQL</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-
+    <section class="hero wrap" aria-labelledby="name">
+      <div class="hero__text">
+        <h1 id="name">Dawit Gebrehiwot</h1>
+        <p class="hero__role">Full-stack developer</p>
+        <p class="hero__lead">I build business platforms from the database to the screen: Angular, React and Next.js in the browser, Java Spring Boot and Node.js (NestJS) behind it, PostgreSQL underneath.</p>
+        <p class="hero__open"><strong>Open to work.</strong> Remote, or relocation with visa sponsorship.</p>
+        <div class="actions">
+          <a class="btn btn--main" href="images/resume.pdf" download="Dawit_Gebrehiwot_Resume.pdf">Download resume <span class="btn__note">PDF</span></a>
+          <a class="btn" href="mailto:dave0ab@gmail.com">Email me</a>
+          <span class="actions__links">
+            <a class="link" href="https://www.linkedin.com/in/dawit-gebrehiwot/">LinkedIn</a>
+            <a class="link" href="https://github.com/dave0ab">GitHub</a>
+          </span>
         </div>
+      </div>
+      <div class="hero__photo">
+        <img src="assets/img/dawit-gebrehiwot.webp" width="512" height="512" alt="Portrait of Dawit Gebrehiwot" fetchpriority="high">
+      </div>
+      <dl class="facts">
+        <div><dt>Based in</dt><dd>Addis Ababa, Ethiopia (UTC+3)</dd></div>
+        <div><dt>Experience</dt><dd>About 3 years, two of them at a bank</dd></div>
+        <div><dt>Education</dt><dd>Bachelor's degree, Computer Science</dd></div>
+        <div><dt>Languages</dt><dd>English and Amharic, both fluent</dd></div>
+      </dl>
+    </section>
+
+    <section class="section wrap" id="work" aria-labelledby="work-title">
+      <div class="section__head">
+        <h2 id="work-title">Selected work</h2>
+        <p>One product of my own and four client platforms. Client systems hold private data, so I show them as simplified drawings, not screenshots.</p>
+      </div>
+
+      <article class="case case--lead">
+        <figure class="case__figure">
+          <a href="https://talentgate.et" aria-label="Open talentgate.et"><img src="assets/img/talentgate-home.webp" width="1440" height="698" loading="lazy" alt="TalentGate home page. The headline reads: Stop reading résumés. Start meeting the right people."></a>
+          <figcaption>The public home page of talentgate.et</figcaption>
+        </figure>
+        <div class="case__body">
+          <p class="case__when">My own startup, Oct 2026 to present</p>
+          <h3>TalentGate</h3>
+          <p class="case__sum">An AI recruiting platform for Ethiopia. I am the lead developer.</p>
+          <dl class="case__story">
+            <dt>Problem</dt>
+            <dd>Recruiters have to read every CV and watch every video interview, in both Amharic and English.</dd>
+            <dt>What I built</dt>
+            <dd>
+              <ul>
+                <li>Most of the backend and web app code, across a web app, admin app, API, AI service and Telegram bot.</li>
+                <li>A NestJS and PostgreSQL backend that isolates each organisation's data, with a published OpenAPI contract and end-to-end tests.</li>
+                <li>AI CV screening, and video-interview transcription in Amharic and English.</li>
+              </ul>
+            </dd>
+            <dt>Technology</dt>
+            <dd>NestJS, Next.js, PostgreSQL, OpenAI API</dd>
+          </dl>
+          <a class="link" href="https://talentgate.et">Visit talentgate.et</a>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case__figure">
+          <svg class="dia" viewBox="0 0 400 250" role="img" aria-label="Drawing: a restaurant's opening hours run from evening past midnight, and one table booking crosses midnight.">
+            <text x="24" y="42" class="t">Opening hours</text>
+            <rect x="24" y="54" width="352" height="40" rx="6" class="n"/>
+            <text x="24" y="132" class="t">Table booking</text>
+            <rect x="176" y="144" width="130" height="40" rx="6" class="hi"/>
+            <path d="M241 54v148" class="l dash"/>
+            <path d="M24 202h352M24 197v10M96 197v10M169 197v10M241 197v10M313 197v10M376 197v10" class="l"/>
+            <text x="24" y="228" class="t s">Evening</text>
+            <text x="241" y="228" class="t s m">Midnight</text>
+            <text x="376" y="228" class="t s e">Closing</text>
+          </svg>
+        </div>
+        <div class="case__body">
+          <p class="case__when">Client work, Aug 2026 to present</p>
+          <h3>GonnaOrder</h3>
+          <p class="case__sum">Online ordering and reservations for restaurants.</p>
+          <dl class="case__story">
+            <dt>Problem</dt>
+            <dd>Bookings do not always fit a simple calendar: guests cancel, groups run several stores, and some restaurants stay open past midnight.</dd>
+            <dt>What I built</dt>
+            <dd>
+              <ul>
+                <li>Self-service reservation cancellation by email link.</li>
+                <li>Shareable category links that work across several stores.</li>
+                <li>Floor-plan and opening-hours rules for bookings that run past midnight.</li>
+                <li>Better handling of how card-payment results update an order, with unit and regression tests.</li>
+              </ul>
+            </dd>
+            <dt>Technology</dt>
+            <dd>Java 21, Spring Boot, Angular 18, TypeScript</dd>
+          </dl>
+          <a class="link" href="https://www.gonnaorder.com/">Visit gonnaorder.com</a>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case__figure">
+          <svg class="dia" viewBox="0 0 400 250" role="img" aria-label="Drawing: admin and client screens call a REST API. The API reads from a Redis cache first and falls back to PostgreSQL.">
+            <path d="M124 72h24v53h20M124 178h24v-53M268 108h12V72h12" class="l"/>
+            <path d="M268 142h12v36h12" class="l dash"/>
+            <rect x="16" y="50" width="108" height="44" rx="6" class="n"/><text x="70" y="77" class="t m">Admin</text>
+            <rect x="16" y="156" width="108" height="44" rx="6" class="n"/><text x="70" y="183" class="t m">Client</text>
+            <rect x="160" y="95" width="108" height="60" rx="6" class="hi"/><text x="214" y="130" class="t m ink">REST API</text>
+            <rect x="292" y="50" width="92" height="44" rx="6" class="n"/><text x="338" y="77" class="t m">Redis</text>
+            <rect x="292" y="156" width="92" height="44" rx="6" class="n"/><text x="338" y="183" class="t m">Postgres</text>
+            <text x="338" y="36" class="t s m">Cache</text>
+            <text x="338" y="222" class="t s m">Fallback</text>
+          </svg>
+        </div>
+        <div class="case__body">
+          <p class="case__when">Client work, Mar 2026 to present</p>
+          <h3>Autoversal</h3>
+          <p class="case__sum">A vehicle data platform.</p>
+          <dl class="case__story">
+            <dt>Problem</dt>
+            <dd>The same vehicle data is read again and again by admin and client users, so it has to be valid, quick to load and available even when the cache is not.</dd>
+            <dt>What I built</dt>
+            <dd>
+              <ul>
+                <li>REST APIs for vehicle master data, VIN records and depreciation schedules, with validation and soft delete.</li>
+                <li>Redis caching for frequently read data, with a fallback when the cache is unavailable.</li>
+                <li>Admin and client screens in Next.js: search, client users and API keys.</li>
+              </ul>
+            </dd>
+            <dt>Technology</dt>
+            <dd>Java 21, Spring Boot, PostgreSQL, Flyway, Redis, Next.js, React</dd>
+          </dl>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case__figure">
+          <svg class="dia" viewBox="0 0 400 250" role="img" aria-label="Drawing: email, WhatsApp messages and documents all arrive in one client record, which triggers a licence-expiry reminder.">
+            <path d="M126 50h22v75h16M126 125h38M126 200h22v-75M264 125h22" class="l"/>
+            <rect x="16" y="28" width="110" height="44" rx="6" class="n"/><text x="71" y="55" class="t m">Email</text>
+            <rect x="16" y="103" width="110" height="44" rx="6" class="n"/><text x="71" y="130" class="t m">WhatsApp</text>
+            <rect x="16" y="178" width="110" height="44" rx="6" class="n"/><text x="71" y="205" class="t m">Documents</text>
+            <rect x="164" y="78" width="100" height="94" rx="6" class="hi"/><text x="214" y="120" class="t m ink">Client</text><text x="214" y="140" class="t m ink">record</text>
+            <rect x="286" y="95" width="100" height="60" rx="6" class="n"/><text x="336" y="120" class="t m">Expiry</text><text x="336" y="140" class="t m">reminder</text>
+          </svg>
+        </div>
+        <div class="case__body">
+          <p class="case__when">Client work, Oct 2025 to present</p>
+          <h3>Medical License Factory CRM</h3>
+          <p class="case__sum">The CRM behind a medical licensing service. I am the main developer.</p>
+          <dl class="case__story">
+            <dt>Problem</dt>
+            <dd>Licences expire, and the dates sit inside uploaded documents while client messages arrive by email and WhatsApp.</dd>
+            <dt>What I built</dt>
+            <dd>
+              <ul>
+                <li>One system for contacts, sales pipeline, cases, documents, tasks and reports.</li>
+                <li>AI that reads licence dates from uploaded documents, and automatic expiry reminders.</li>
+                <li>Email and WhatsApp Business messages inside each client's record.</li>
+              </ul>
+            </dd>
+            <dt>Technology</dt>
+            <dd>Angular, TypeScript, Node.js, Express, Prisma, PostgreSQL, OpenAI API</dd>
+          </dl>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case__figure">
+          <svg class="dia" viewBox="0 0 400 250" role="img" aria-label="Drawing: one single sign-on leads to three clinics, and each clinic has its own separate database.">
+            <path d="M200 76v34M74 134v-24h252v24M200 110v24" class="l"/>
+            <rect x="120" y="28" width="160" height="48" rx="6" class="hi"/><text x="200" y="57" class="t m ink">Single sign-on</text>
+            <g class="n"><path d="M24 146v62c0 7 22 12 50 12s50-5 50-12v-62"/><ellipse cx="74" cy="146" rx="50" ry="12"/></g>
+            <g class="n"><path d="M150 146v62c0 7 22 12 50 12s50-5 50-12v-62"/><ellipse cx="200" cy="146" rx="50" ry="12"/></g>
+            <g class="n"><path d="M276 146v62c0 7 22 12 50 12s50-5 50-12v-62"/><ellipse cx="326" cy="146" rx="50" ry="12"/></g>
+            <text x="74" y="192" class="t m">Clinic A</text><text x="200" y="192" class="t m">Clinic B</text><text x="326" y="192" class="t m">Clinic C</text>
+          </svg>
+        </div>
+        <div class="case__body">
+          <p class="case__when">Client work, Jul 2025 to Jul 2026</p>
+          <h3>LabEndoc</h3>
+          <p class="case__sum">A healthcare platform for multiple clinics. I was the main developer.</p>
+          <dl class="case__story">
+            <dt>Problem</dt>
+            <dd>Several clinics use one platform, but their records must never mix.</dd>
+            <dt>What I built</dt>
+            <dd>
+              <ul>
+                <li>A separate database for each clinic behind a single sign-on.</li>
+                <li>Google sign-in, two-factor codes, role-based access and audit logs.</li>
+                <li>AI transcription of clinical notes, and SMS messaging.</li>
+                <li>Automated deployment with Docker and GitHub Actions.</li>
+              </ul>
+            </dd>
+            <dt>Technology</dt>
+            <dd>Angular, TypeScript, Node.js, Express, Prisma, PostgreSQL, Docker</dd>
+          </dl>
+        </div>
+      </article>
+
+      <div class="also">
+        <h3>Smaller contracts</h3>
+        <ul>
+          <li>A Java component that reads documents with AWS Textract and Bedrock</li>
+          <li>Chapa payment-gateway integration</li>
+          <li>AWS deployment pipelines</li>
+        </ul>
       </div>
     </section>
 
-    <!-- ***** Stats / Achievements ***** -->
-
-    <section class="stats" id="stats">
-      <div class="row">
-        <h2>Achievements</h2>
-        <div class="stats__grid">
-          <div class="stats__card">
-            <span class="stats__number">$10K+</span>
-            <span class="stats__label">Earned on Upwork</span>
-          </div>
-          <div class="stats__card">
-            <span class="stats__number">20</span>
-            <span class="stats__label">Completed Contracts</span>
-          </div>
-        </div>
+    <section class="section wrap" id="experience" aria-labelledby="exp-title">
+      <div class="section__head">
+        <h2 id="exp-title">Experience</h2>
       </div>
+      <ol class="time">
+        <li>
+          <p class="time__when">Oct 2026 to present</p>
+          <div>
+            <h3>Lead Developer, TalentGate</h3>
+            <p>My own startup, Addis Ababa. I lead development of the web app, admin app, API, AI service and Telegram bot.</p>
+          </div>
+        </li>
+        <li>
+          <p class="time__when">2024 to present</p>
+          <div>
+            <h3>Freelance <span class="keep">Full-Stack</span> Developer</h3>
+            <p>Self-employed, remote. Client projects on contract, including 20 completed contracts on <a href="https://www.upwork.com/freelancers/dave0ab">Upwork</a>.</p>
+            <ul class="time__sub">
+              <li><span>GonnaOrder</span> <span>Aug 2026 to present</span></li>
+              <li><span>Autoversal</span> <span>Mar 2026 to present</span></li>
+              <li><span>Medical License Factory</span> <span>Oct 2025 to present</span></li>
+              <li><span>LabEndoc</span> <span>Jul 2025 to Jul 2026</span></li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="time__when">Jul 2024 to Feb 2026</p>
+          <div>
+            <h3>Officer, ATM Service, Zemen Bank</h3>
+            <p>Supported the bank's ATM service with the IT and operations teams. Alongside this role, developed and maintained internal tools for transaction monitoring and data validation.</p>
+          </div>
+        </li>
+        <li>
+          <p class="time__when">Feb 2024 to Jun 2024</p>
+          <div>
+            <h3>Officer II, Information Support Service, Zemen Bank</h3>
+            <p>Provided information-systems support to bank staff and contributed to in-house process automation.</p>
+          </div>
+        </li>
+        <li class="time__edu">
+          <p class="time__when">2019 to 2023</p>
+          <div>
+            <h3>Bachelor's degree, Computer Science</h3>
+            <p>Woldia University, Ethiopia.</p>
+          </div>
+        </li>
+      </ol>
     </section>
 
-    <!-- ***** Skills ***** -->
-
-    <section class="skills" id="skills">
-      <div class="row">
-        <h2>Skills</h2>
-        <div class="skills__groups">
-
-          <div class="skills__group">
-            <h4 class="skills__group-title">Frontend</h4>
-            <div class="skills__tags">
-              <span class="skills__tag">Angular</span>
-              <span class="skills__tag">TypeScript</span>
-              <span class="skills__tag">Angular Material</span>
-              <span class="skills__tag">HTML / CSS</span>
-            </div>
-          </div>
-
-          <div class="skills__group">
-            <h4 class="skills__group-title">Backend</h4>
-            <div class="skills__tags">
-              <span class="skills__tag">Spring Boot</span>
-              <span class="skills__tag">Java</span>
-              <span class="skills__tag">NestJS</span>
-              <span class="skills__tag">REST API</span>
-              <span class="skills__tag">Microservices</span>
-            </div>
-          </div>
-
-          <div class="skills__group">
-            <h4 class="skills__group-title">Database</h4>
-            <div class="skills__tags">
-              <span class="skills__tag">PostgreSQL</span>
-              <span class="skills__tag">Spring Data JPA</span>
-            </div>
-          </div>
-
-          <div class="skills__group">
-            <h4 class="skills__group-title">Cloud &amp; DevOps</h4>
-            <div class="skills__tags">
-              <span class="skills__tag">AWS EC2</span>
-              <span class="skills__tag">AWS Textract</span>
-              <span class="skills__tag">AWS Bedrock</span>
-              <span class="skills__tag">CI/CD Pipelines</span>
-              <span class="skills__tag">Nginx</span>
-              <span class="skills__tag">SSL / HTTPS</span>
-              <span class="skills__tag">GitHub Actions</span>
-            </div>
-          </div>
-
-          <div class="skills__group">
-            <h4 class="skills__group-title">Integrations</h4>
-            <div class="skills__tags">
-              <span class="skills__tag">MPGS</span>
-              <span class="skills__tag">Chapa Payment</span>
-              <span class="skills__tag">WhatsApp API</span>
-              <span class="skills__tag">Google APIs</span>
-              <span class="skills__tag">3DS Challenge Flow</span>
-            </div>
-          </div>
-
-        </div>
+    <section class="section wrap" id="skills" aria-labelledby="skills-title">
+      <div class="section__head">
+        <h2 id="skills-title">Skills</h2>
       </div>
+      <dl class="skills">
+        <div><dt>Frontend</dt><dd>Angular (17 to 21), TypeScript, RxJS, React, Next.js, Tailwind CSS, HTML, CSS</dd></div>
+        <div><dt>Backend</dt><dd>Java 21, Spring Boot, Spring Data JPA, Node.js, NestJS, Express, REST APIs, OpenAPI</dd></div>
+        <div><dt>Data</dt><dd>PostgreSQL, Prisma, Flyway, Redis</dd></div>
+        <div><dt>Testing</dt><dd>JUnit, Jest, Playwright, end-to-end API tests</dd></div>
+        <div><dt>DevOps and cloud</dt><dd>Docker, GitHub Actions, Nginx, Linux, AWS (CodePipeline, Textract, Bedrock)</dd></div>
+        <div><dt>AI and integrations</dt><dd>OpenAI API, speech-to-text, Chapa payments, WhatsApp Business, IMAP/SMTP email, SMS</dd></div>
+      </dl>
     </section>
 
-    <!-- ***** Experience ***** -->
-
-    <section class="experience" id="experience">
-      <div class="row">
-        <h2>Experience</h2>
-        <div class="experience__timeline">
-
-          <div class="experience__item">
-            <div class="experience__meta">
-              <span class="experience__date">Oct 2026 – Present</span>
-            </div>
-            <div class="experience__content">
-              <h3 class="experience__role">Lead Developer</h3>
-              <span class="experience__company">TalentGate (own startup)</span>
-              <ul class="experience__list">
-                <li>Lead development of the web app, admin app, API, AI service and Telegram bot</li>
-                <li>Designed the NestJS and PostgreSQL backend with organisation-level data isolation and end-to-end tests</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="experience__item">
-            <div class="experience__meta">
-              <span class="experience__date">2024 – Present</span>
-            </div>
-            <div class="experience__content">
-              <h3 class="experience__role">Freelance Full-Stack Developer</h3>
-              <span class="experience__company">Self-employed, remote</span>
-              <ul class="experience__list">
-                <li>GonnaOrder (Aug 2026 – Present): Java Spring Boot and Angular features</li>
-                <li>Autoversal (Mar 2026 – Present): Spring Boot APIs, Redis caching and Next.js screens</li>
-                <li>Medical License Factory (Oct 2025 – Present): main developer of the licensing CRM</li>
-                <li>LabEndoc (Jul 2025 – Jul 2026): main developer of the multi-clinic healthcare platform</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="experience__item">
-            <div class="experience__meta">
-              <span class="experience__date">Jul 2024 – Feb 2026</span>
-            </div>
-            <div class="experience__content">
-              <h3 class="experience__role">Officer, ATM Service</h3>
-              <span class="experience__company">Zemen Bank</span>
-              <ul class="experience__list">
-                <li>Supported the bank's ATM service with IT and operations teams</li>
-                <li>Alongside this role, developed and maintained internal tools for transaction monitoring and data validation</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="experience__item">
-            <div class="experience__meta">
-              <span class="experience__date">Feb 2024 – Jun 2024</span>
-            </div>
-            <div class="experience__content">
-              <h3 class="experience__role">Officer II, Information Support Service</h3>
-              <span class="experience__company">Zemen Bank</span>
-              <ul class="experience__list">
-                <li>Provided information-systems support to bank staff</li>
-              </ul>
-            </div>
-          </div>
-
-
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__in">
+        <div>
+          <h2 id="contact-title">Hiring a <span class="keep">full-stack</span> developer?</h2>
+          <p>Email is the quickest way to reach me. I am open to remote roles and to relocation with visa sponsorship.</p>
+          <a class="btn btn--main" href="images/resume.pdf" download="Dawit_Gebrehiwot_Resume.pdf">Download resume <span class="btn__note">PDF</span></a>
         </div>
+        <dl class="reach">
+          <div><dt>Email</dt><dd><a href="mailto:dave0ab@gmail.com">dave0ab@gmail.com</a></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+251920743743">+251 920 743 743</a></dd></div>
+          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/dawit-gebrehiwot/">in/dawit-gebrehiwot</a></dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/dave0ab">dave0ab</a></dd></div>
+        </dl>
       </div>
     </section>
-
-    <!-- ***** About ***** -->
-
-    <section class="about" id="about">
-      <div class="row">
-        <h2>About Me</h2>
-        <div class="about__content">
-          <div class="about__text">
-            <p style="text-align: justify;">
-              I am a full-stack developer who builds and runs business platforms in healthcare, restaurant ordering, vehicle data and recruiting. I work with Angular and React on the frontend, and Java Spring Boot and Node.js on the backend.
-            </p>
-            <p style="text-align: justify;">
-              Two years at a commercial bank gave me a practical understanding of reliability, security and data accuracy. I am open to remote work and to relocation with visa sponsorship.
-            </p>
-            <p style="text-align: justify;">
-              I hold a bachelor's degree in Computer Science from Woldia University (2023).
-            </p>
-
-            <a href="./images/resume.pdf" class="btn">My Resume</a>
-          </div>
-
-          <div class="about__photo-container">
-            <img class="about__photo" src="./images/dave.jpg" alt="Dawit Gebrehiwot" />
-          </div>
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <!-- ***** Contact ***** -->
-
-  <section class="contact" id="contact">
-    <div class="row">
-      <h2>Get in Touch</h2>
-      <div class="contact__info">
-        <p style="text-align: justify;">
-          Looking to build a scalable SaaS platform, secure API, or production-ready system? Or want to discuss a project, ask a question, or just say hello? Feel free to reach out — I respond quickly and am available now.
-        </p>
-      </div>
-      <a href="mailto:dave0ab@gmail.com" class="btn">dave0ab@gmail.com</a>
-      <a class="btn">Call: +251 920 743 743</a>
-      <a href="https://www.upwork.com/freelancers/dave0ab" target="_blank" class="btn">Hire Me</a>
-    </div>
-  </section>
-
-  <!-- ***** Footer ***** -->
-
-  <footer role="contentinfo" class="footer">
-    <div class="row">
-      <ul class="footer__social-links">
-        <li class="footer__social-link-item">
-          <a href="https://twitter.com/Dawit58816149" title="Twitter">
-            <img src="./images/twitter.svg" class="footer__social-image" alt="Twitter">
-          </a>
-        </li>
-        <li class="footer__social-link-item">
-          <a href="https://github.com/dave0ab" title="GitHub">
-            <img src="./images/github.svg" class="footer__social-image" alt="GitHub">
-          </a>
-        </li>
-        <li class="footer__social-link-item">
-          <a href="https://t.me/dave0ab" title="Telegram">
-            <img src="./images/telegram.svg" class="footer__social-image" alt="Telegram">
-          </a>
-        </li>
-        <li class="footer__social-link-item">
-          <a href="https://www.linkedin.com/in/dawit-gebrehiwot/" title="LinkedIn">
-            <img src="./images/linkedin.svg" class="footer__social-image" alt="LinkedIn">
-          </a>
-        </li>
-        <li class="footer__social-link-item">
-          <a href="https://www.upwork.com/freelancers/dave0ab" title="Upwork">
-            <img src="./images/upwork.png" class="footer__social-image" alt="Upwork">
-          </a>
-        </li>
-      </ul>
-      <p class="footer__copy">&copy; 2026 Dawit Gebrehiwot. All rights reserved.</p>
-    </div>
+  <footer class="foot wrap">
+    <p>&copy; 2026 Dawit Gebrehiwot</p>
+    <a href="#top">Back to top</a>
   </footer>
-
-  <a href="#top" class="back-to-top" title="Back to Top">
-    <img src="./images/arrow-up.svg" alt="Back to Top" class="back-to-top__image"/>
-  </a>
-  <script src="./index.js"></script>
 </body>
-
 </html>
