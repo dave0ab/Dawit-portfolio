@@ -197,3 +197,11 @@ figcaption { margin-top: 0.6rem; font-size: 0.9375rem; color: var(--soft); }
   .bar__nav, .theme, .skip, .foot a { display: none; }
   .case, .time > li { break-inside: avoid; }
 }
+
+/* ---------- Client results ---------- */
+.quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.5rem 2rem; }
+.quotes figure { margin: 0; padding: 1.25rem 1.5rem; background: var(--panel); border-left: 5px solid var(--gold); }
+.quotes blockquote { margin: 0; line-height: 1.55; }
+.quotes blockquote::before { content: "\201C"; }
+.quotes blockquote::after { content: "\201D"; }
+.quotes figcaption { margin-top: 0.8rem; color: var(--soft); }
